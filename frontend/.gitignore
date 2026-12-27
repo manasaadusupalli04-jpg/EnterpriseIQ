@@ -1,0 +1,44 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and vector storage
+*.db
+*.sqlite
+*.sqlite3
+chroma/
+chroma_db/
+chromadb/
+data/
+*.duckdb
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Build and generated files
+build/
+*.egg-info/
+# Test and coverage files
+.coverage
+htmlcov/
+
+# Local upload and temporary data
+data/pending_uploads/
+data/test_uploads/
+
+# Other generated data
+data/
+!data/.gitkeep
